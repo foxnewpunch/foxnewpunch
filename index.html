@@ -439,6 +439,42 @@
         }
         @keyframes spin { to { transform: rotate(360deg); } }
 
+        /* ===== STEAM BUTTON ===== */
+        .btn-steam {
+            background: linear-gradient(90deg, #1b2838, #2a475e);
+            border: 1px solid #66c0f4;
+            color: #c7d5e0;
+            text-decoration: none;
+            font-weight: 700;
+            padding: 0.6rem 1rem;
+            border-radius: 3px;
+            text-align: center;
+            transition: all 0.15s;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .btn-steam:hover {
+            background: linear-gradient(90deg, #66c0f4, #417a9b);
+            color: #171a21;
+            box-shadow: 0 0 12px rgba(102, 192, 244, 0.5);
+        }
+        .btn-steam img {
+            width: 18px;
+            height: 18px;
+            object-fit: contain;
+            filter: drop-shadow(0 0 2px rgba(0,0,0,0.5));
+        }
+        .download-buttons-row .btn-steam {
+            flex: 1;
+            padding: 0.6rem 0.5rem;
+            font-size: 0.72rem;
+        }
+
         .badge-dev {
             background: #22303f; border: 1px dashed #4a6070;
             color: #8ba6b7; border-radius: 3px; padding: 0.6rem 1rem;
@@ -835,12 +871,16 @@
             </div>
         </div>
 
-        <!-- FOXNEWPUNCH ODYSSEY (Одна кнопка) -->
+        <!-- FOXNEWPUNCH ODYSSEY (Одна кнопка + Steam) -->
         <div class="project-card" data-project="foxnewpunch">
             <div class="card-header"><div class="project-icon"><img src="images/icon_foxnewpunch.png" alt="FOXNEWPUNCH" onerror="this.style.display='none'; this.parentElement.innerText='FP'"></div><div class="project-name">FOXNEWPUNCH ODYSSEY</div></div>
             <div class="project-desc">Нарративная стратегия / цифровая археология. Новый виток экспедиции.<div class="badge-fnp">153 тайтла | Ивенты</div></div>
             <div class="download-area">
                 <a class="btn-download" href="https://drive.google.com/file/d/1fB5_yFV3NM2CNIUcXxpqFkLFvrLqx10-/view?usp=sharing" target="_blank">Скачать FOXNEWPUNCH ODYSSEY</a>
+                <a class="btn-steam" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3833651498" target="_blank">
+                    <img src="images/icon_steam.png" alt="Steam" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'%2366c0f4\' d=\'M12 2a10 10 0 0 0-9.95 9h5.28a3 3 0 0 1 2.67 1.6l1.2 2.1 1.6-3.2a3 3 0 0 1 2.7-1.6H22A10 10 0 0 0 12 2zm-3 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\'/></svg>'">
+                    Открыть в Steam
+                </a>
                 <span class="release-note">Релиз: 2026</span>
             </div>
         </div>
@@ -876,12 +916,16 @@
             </div>
         </div>
 
-        <!-- FNP VANILLA -->
+        <!-- FNP VANILLA (+ Steam) -->
         <div class="project-card" data-project="fnpvanilla">
             <div class="card-header"><div class="project-icon"><img src="images/icon_vanilla.png" alt="FNP VANILLA" onerror="this.style.display='none'; this.parentElement.innerText='FV'"></div><div class="project-name">FNP VANILLA</div></div>
             <div class="project-desc">Стабильный слой для работы с артефактами.<div class="badge-fnp">База | Лёгкий вес</div></div>
             <div class="download-area">
                 <a class="btn-download" href="https://drive.google.com/file/d/1pltY1RvI6QBVKCmEIDMwjPuFU9Lh0mTX/view?usp=drive_link" target="_blank">Скачать FNP VANILLA CORE</a>
+                <a class="btn-steam" https://steamcommunity.com/sharedfiles/filedetails/?id=3559884723">
+                    <img src="images/icon_steam.png" alt="Steam" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'%2366c0f4\' d=\'M12 2a10 10 0 0 0-9.95 9h5.28a3 3 0 0 1 2.67 1.6l1.2 2.1 1.6-3.2a3 3 0 0 1 2.7-1.6H22A10 10 0 0 0 12 2zm-3 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\'/></svg>'">
+                    Открыть в Steam
+                </a>
             </div>
         </div>
 
@@ -895,11 +939,18 @@
             </div>
         </div>
 
-        <!-- FOXNEWPUNCH 2 (В РАЗРАБОТКЕ) -->
+        <!-- FOXNEWPUNCH 2 (ВЫШЕЛ + Steam) -->
         <div class="project-card" data-project="foxnewpunch2">
             <div class="card-header"><div class="project-icon"><img src="images/icon_foxnewpunch2.png" alt="FOXNEWPUNCH 2" onerror="this.style.display='none'; this.parentElement.innerText='F2'"></div><div class="project-name">FOXNEWPUNCH 2</div></div>
             <div class="project-desc">Продолжение цифровой саги. Глубже, темнее.<div class="badge-fnp">Экспедиционный режим</div></div>
-            <div class="download-area"><div class="badge-dev">В разработке</div><span class="release-note">Релиз: осень 2027</span></div>
+            <div class="download-area">
+                <a class="btn-download" href="https://drive.google.com/file/d/1V1fhPRcfVNdoj57WRAIQxztcisV3rEZW/view?usp=sharing" target="_blank">Скачать FOXNEWPUNCH 2</a>
+                <a class="btn-steam" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3838094792/" target="_blank">
+                    <img src="images/icon_steam.png" alt="Steam" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'%2366c0f4\' d=\'M12 2a10 10 0 0 0-9.95 9h5.28a3 3 0 0 1 2.67 1.6l1.2 2.1 1.6-3.2a3 3 0 0 1 2.7-1.6H22A10 10 0 0 0 12 2zm-3 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\'/></svg>'">
+                    Открыть в Steam
+                </a>
+                <span class="release-note">Релиз: 2026</span>
+            </div>
         </div>
 
         <!-- PUNCHX LIBRARY (Одна кнопка) -->
@@ -993,7 +1044,7 @@
 <script>
     // ===== ЗВУКИ КЛИКОВ (без музыки) =====
     const soundClick = new Audio('sound/click.ogg');
-    const soundWarEnd = new Audio('sound/warEnd.ogg');
+    const soundWarEnd = new Audio('sound/war_end.ogg');
 
     function playClick() {
         soundClick.currentTime = 0;
@@ -1070,7 +1121,8 @@
             price: 'Бесплатно',
             desc: 'Нарративная стратегия / цифровая археология. Новый виток экспедиции в Бездну. Переработанная механика, новые артефакты и сюжетные линии.',
             screenshots: ['images/screenshot_foxnewpunch_1.jpg', 'images/screenshot_foxnewpunch_2.jpg', 'images/screenshot_foxnewpunch_3.jpg'],
-            download: 'https://drive.google.com/file/d/1fB5_yFV3NM2CNIUcXxpqFkLFvrLqx10-/view?usp=sharing',
+            download: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3833651498',
+            steam: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3833651498',
             trailer: null,
             inDevelopment: false
         },
@@ -1123,11 +1175,12 @@
             iconFallback: 'https://placehold.co/140x140/1f232c/66c0f4?text=FV',
             dev: 'FNP TECHNOLOGIES',
             date: '2025-01-20',
-            size: '1.21 GB',
+            size: '60 MB',
             price: 'Бесплатно',
             desc: 'Стабильный слой для работы с артефактами. Базовая платформа для всех инструментов FNP.',
             screenshots: ['images/screenshot_vanilla_1.jpg', 'images/screenshot_vanilla_2.jpg'],
             download: 'https://drive.google.com/file/d/1pltY1RvI6QBVKCmEIDMwjPuFU9Lh0mTX/view?usp=drive_link',
+            steam: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3559884723/',
             trailer: null
         },
         punchcraft: {
@@ -1148,14 +1201,15 @@
             icon: 'images/icon_foxnewpunch2.png',
             iconFallback: 'https://placehold.co/140x140/1f232c/66c0f4?text=F2',
             dev: 'FNP TECHNOLOGIES',
-            date: 'Осень 2027',
-            size: 'TBA',
+            date: '2026',
+            size: '570 MB',
             price: 'Бесплатно',
-            desc: 'Продолжение цифровой саги. Глубже, темнее. Экспедиционный режим, новые артефакты. В разработке.',
+            desc: 'Продолжение цифровой саги. Глубже, темнее. Экспедиционный режим, новые артефакты.',
             screenshots: ['images/screenshot_foxnewpunch2_1.jpg', 'images/screenshot_foxnewpunch2_2.jpg'],
-            download: '#',
+            download: 'https://drive.google.com/file/d/1V1fhPRcfVNdoj57WRAIQxztcisV3rEZW/view?usp=drive_link',
+            steam: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3838094792/',
             trailer: null,
-            inDevelopment: true
+            inDevelopment: false
         },
         punchxlibrary: {
             title: 'PUNCHX LIBRARY',
@@ -1192,6 +1246,8 @@
     const content = document.getElementById('detailContent');
     const closeBtn = document.getElementById('detailClose');
 
+    const STEAM_SVG = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%2366c0f4' d='M12 2a10 10 0 0 0-9.95 9h5.28a3 3 0 0 1 2.67 1.6l1.2 2.1 1.6-3.2a3 3 0 0 1 2.7-1.6H22A10 10 0 0 0 12 2zm-3 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z'/></svg>";
+
     function openDetail(projectId) {
         const p = projectsData[projectId];
         if (!p) return;
@@ -1206,7 +1262,6 @@
         
         // Логика для одной или двух кнопок
         if (typeof p.download === 'object' && p.download !== null) {
-            // Если скачивание представлено объектом {pc, android}
             let pcBtn = p.download.pc && p.download.pc !== '#' 
                 ? `<a class="detail-download-btn download-link" href="${p.download.pc}" target="_blank">💻 Скачать ПК</a>` 
                 : `<div style="background:#22303f; border:1px dashed #4a6070; padding:0.7rem 1.6rem; border-radius:3px; display:inline-block; color:#8ba6b7; text-transform:uppercase; letter-spacing:0.5px; font-size:0.82rem; margin-right:0.6rem; margin-bottom:0.6rem;">ПК (скоро)</div>`;
@@ -1218,11 +1273,15 @@
             downloadHtml = pcBtn + androidBtn;
 
         } else if (p.download && p.download !== '#' && p.download !== '') {
-            // Обычная одиночная кнопка
             downloadHtml = `<a class="detail-download-btn download-link" href="${p.download}" target="_blank">⬇ Скачать бесплатно</a>`;
         } else if (p.download === '#' || p.download === '') {
-            // В разработке
             downloadHtml = `<div style="background:#22303f; border:1px dashed #4a6070; padding:0.7rem 1.6rem; border-radius:3px; display:inline-block; color:#8ba6b7; text-transform:uppercase; letter-spacing:0.5px; font-size:0.82rem;">В РАЗРАБОТКЕ</div>`;
+        }
+
+        // Steam-кнопка в детальном окне
+        let steamHtml = '';
+        if (p.steam) {
+            steamHtml = `<a class="detail-download-btn" style="background: linear-gradient(90deg, #1b2838, #2a475e); border:1px solid #66c0f4; color:#c7d5e0;" href="${p.steam}" target="_blank"><img src="images/icon_steam.png" alt="Steam" style="width:18px;height:18px;object-fit:contain;margin-right:6px;filter:drop-shadow(0 0 2px rgba(0,0,0,0.5));" onerror="this.src='${STEAM_SVG}'"> Открыть в Steam</a>`;
         }
 
         let trailerHtml = '';
@@ -1252,6 +1311,7 @@
                 <div class="detail-screenshots">${screenshotsHtml}</div>
                 <div style="display:flex; flex-wrap:wrap; align-items:center;">
                     ${downloadHtml}
+                    ${steamHtml}
                     ${trailerHtml}
                 </div>
             </div>
@@ -1279,11 +1339,15 @@
                 e.preventDefault();
                 playClick();
                 const btn = e.target.closest('.btn-download');
-                // Не обрабатываем ссылку, если href="#"
                 if (btn.getAttribute('href') === '#') {
                     return;
                 }
                 window.open(btn.href, '_blank');
+                return;
+            }
+            if (e.target.closest('.btn-steam')) {
+                // Просто даём ссылке открыться в новой вкладке, но без открытия overlay
+                playClick();
                 return;
             }
             if (e.target.closest('.badge-dev')) {
