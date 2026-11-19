@@ -922,7 +922,7 @@
             <div class="project-desc">Стабильный слой для работы с артефактами.<div class="badge-fnp">База | Лёгкий вес</div></div>
             <div class="download-area">
                 <a class="btn-download" href="https://drive.google.com/file/d/1pltY1RvI6QBVKCmEIDMwjPuFU9Lh0mTX/view?usp=drive_link" target="_blank">Скачать FNP VANILLA CORE</a>
-                <a class="btn-steam" https://steamcommunity.com/sharedfiles/filedetails/?id=3559884723">
+                <a class="btn-steam" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3559884723">
                     <img src="images/icon_steam.png" alt="Steam" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'%2366c0f4\' d=\'M12 2a10 10 0 0 0-9.95 9h5.28a3 3 0 0 1 2.67 1.6l1.2 2.1 1.6-3.2a3 3 0 0 1 2.7-1.6H22A10 10 0 0 0 12 2zm-3 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z\'/></svg>'">
                     Открыть в Steam
                 </a>
@@ -976,6 +976,26 @@
                 <span class="release-note">Релиз: 2026 — VOID ARCHIVE 1.0</span>
             </div>
         </div>
+
+        <!-- FNP LEGACY (НОВЫЙ РЕЛИЗ) -->
+        <div class="project-card" data-project="fnplegacy">
+            <div class="card-header"><div class="project-icon"><img src="images/icon_fnplegacy.png" alt="FNP LEGACY" onerror="this.style.display='none'; this.parentElement.innerText='FL'"></div><div class="project-name">FNP LEGACY</div></div>
+            <div class="project-desc">Архивный слой экспедиции. Все протоколы, коды и артефакты прошлых лет в одном месте.<div class="badge-fnp">Архив | Наследие</div></div>
+            <div class="download-area">
+                <a class="btn-download" href="https://drive.google.com/file/d/1FUnBY198i5W4bvt6DwIeACSIUCQIyJ70/view?usp=drive_link" target="_blank">Скачать FNP LEGACY</a>
+                <span class="release-note">Релиз: 2026 — LEGACY EDITION</span>
+            </div>
+        </div>
+
+        <!-- FNP SKIN FOR MY SUMMER CAR (НОВЫЙ РЕЛИЗ) -->
+        <div class="project-card" data-project="fnpskinmsc">
+            <div class="card-header"><div class="project-icon"><img src="images/icon_fnpskin_msc.png" alt="FNP SKIN MSC" onerror="this.style.display='none'; this.parentElement.innerText='🚗'"></div><div class="project-name">FNP SKIN — MY SUMMER CAR</div></div>
+            <div class="project-desc">Официальный скин на машину FNP для My Summer Car. Аномальный тюнинг из Бездны.<div class="badge-fnp">Скин | Тюнинг</div></div>
+            <div class="download-area">
+                <a class="btn-download" href="https://drive.google.com/file/d/11WUPMGbIW-tiZX4SdcuJOlQIl_bGq1dC/view?usp=drive_link" target="_blank">Скачать скин FNP</a>
+                <span class="release-note">Релиз: 2026 — Satsuma FNP Edition</span>
+            </div>
+        </div>
     </div>
 
     <!-- ===== SCREENSHOTS ===== -->
@@ -998,6 +1018,7 @@
     <div class="news-block">
         <div class="news-header"><span style="font-size:1.4rem;">FNP</span><h2>Новости FNP / Архивный свод</h2></div>
         <div class="news-list">
+            <div class="news-item"><div class="news-date">03/2026 — РЕЛИЗ</div><div class="news-title">FNP LEGACY и скин для My Summer Car вышли!</div><div class="news-excerpt">Архивный слой экспедиции и официальный тюнинг Satsuma FNP Edition теперь доступны для скачивания.</div></div>
             <div class="news-item"><div class="news-date">03/2026 — ПРОТОКОЛ V17</div><div class="news-title">Финальное тестирование FOXNEWPUNCH ODYSSEY V17</div><div class="news-excerpt">Исправлен критический баг «потеря памяти».</div></div>
             <div class="news-item"><div class="news-date">02/2026 — ИНФРАСТРУКТУРА</div><div class="news-title">FNPpass: система верификации запущена</div><div class="news-excerpt">Удостоверение «Свой» теперь работает через хеш-протокол.</div></div>
             <div class="news-item"><div class="news-date">01/2026 — ЭКСПЕДИЦИЯ</div><div class="news-title">Стратегград — цифровая столица FNP</div><div class="news-excerpt">Стены укреплены, курицы несут дозор.</div></div>
@@ -1236,6 +1257,34 @@
             desc: 'Архиватор визуальных артефактов. Сбор, каталогизация и хранение цифровых изображений. Инструмент для цифрового археолога. Релиз VOID ARCHIVE 1.0.',
             screenshots: ['images/screenshot_pxl_1.jpg', 'images/screenshot_pxl_2.jpg'],
             download: 'https://drive.google.com/file/d/12aebv06eQ7LhVgkHkj-gwwumjYl-LPgo/view?usp=drive_link',
+            trailer: null,
+            inDevelopment: false
+        },
+        fnplegacy: {
+            title: 'FNP LEGACY',
+            icon: 'images/icon_fnplegacy.png',
+            iconFallback: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231a1a2e'/><rect x='15' y='30' width='70' height='40' fill='%2366c0f4' rx='4'/><text x='50' y='57' font-size='20' text-anchor='middle' fill='%231a1a2e' font-weight='bold'>LEGACY</text></svg>",
+            dev: 'FNP TECHNOLOGIES',
+            date: '2026',
+            size: '410 MB',
+            price: 'Бесплатно',
+            desc: 'FNP LEGACY — архивный слой экспедиции. Все протоколы, коды и артефакты прошлых лет в одном месте. Наследие цифровой археологии: от первых версий LEGION X до закрытых экспериментов Бездны. Релиз LEGACY EDITION.',
+            screenshots: ['images/screenshot_legacy_1.jpg', 'images/screenshot_legacy_2.jpg', 'images/screenshot_legacy_3.jpg'],
+            download: 'https://drive.google.com/file/d/1FUnBY198i5W4bvt6DwIeACSIUCQIyJ70/view?usp=drive_link',
+            trailer: null,
+            inDevelopment: false
+        },
+        fnpskinmsc: {
+            title: 'FNP SKIN — MY SUMMER CAR',
+            icon: 'images/icon_fnpskin_msc.png',
+            iconFallback: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231a1a2e'/><rect x='20' y='40' width='60' height='20' rx='5' fill='%2366c0f4'/><circle cx='30' cy='65' r='8' fill='%23c7d5e0'/><circle cx='70' cy='65' r='8' fill='%23c7d5e0'/><text x='50' y='30' font-size='14' text-anchor='middle' fill='%23deceef' font-weight='bold'>FNP</text></svg>",
+            dev: 'FNP TECHNOLOGIES',
+            date: '2026',
+            size: '5 MB',
+            price: 'Бесплатно',
+            desc: 'Официальный скин на машину FNP для My Summer Car. Аномальный тюнинг из Бездны: уникальная раскраска кузова Satsuma с символикой FNP, цифровыми артефактами и градиентом экспедиции. Релиз Satsuma FNP Edition. Установка через MSCLoader или замену текстур.',
+            screenshots: ['images/screenshot_skin_msc_1.jpg', 'images/screenshot_skin_msc_2.jpg'],
+            download: 'https://drive.google.com/file/d/11WUPMGbIW-tiZX4SdcuJOlQIl_bGq1dC/view?usp=drive_link',
             trailer: null,
             inDevelopment: false
         }
