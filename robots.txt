@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://foxnewpunch.github.io/foxnewpunch/sitemap.xml
