@@ -1,1 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>PUNCHX LIBRARY — загрузка лаунчера | FOXNEWPUNCH MAIN</title>
+<meta name="description" content="Скачать PUNCHX LIBRARY — клиент-лаунчер и платформу распространения ПО от FNP TECHNOLOGIES. Выберите свою ОС: Windows, Linux, Android.">
+<link rel="canonical" href="https://foxnewpunch.github.io/foxnewpunch/punchx-library/">
+
+<meta property="og:title" content="PUNCHX LIBRARY — загрузка лаунчера">
+<meta property="og:description" content="Клиент-лаунчер экосистемы FNP. Выберите ОС и скачайте PUNCHX LIBRARY.">
+<meta property="og:image" content="https://static.wikia.nocookie.net/foxnewpunch/images/a/ab/PunchXlib.png/revision/latest/scale-to-width-down/284?cb=20251208190136&path-prefix=ru">
+<meta property="og:url" content="https://foxnewpunch.github.io/foxnewpunch/punchx-library/">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+  --steam-bg: #1b2838;
+  --steam-bg-dark: #171a21;
+  --steam-bg-darker: #0e141b;
+  --steam-panel: #16202d;
+  --steam-panel-light: #2a475e;
+  --steam-blue: #66c0f4;
+  --steam-blue-dark: #417a9b;
+  --steam-green: #5c7e10;
+  --steam-green-light: #75b022;
+  --steam-text: #c7d5e0;
+  --steam-text-dim: #8ba6b7;
+  --steam-text-bright: #ffffff;
+  --steam-border: #2a3f5a;
+  --steam-hover: #316282;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: linear-gradient(180deg, #171a21 0%, #1b2838 100%);
+  font-family: 'Motiva Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--steam-text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* TOP BAR */
+.steam-topbar {
+  background: #171a21; border-bottom: 1px solid #000;
+  position: sticky; top: 0; z-index: 900;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+.steam-topbar-inner {
+  max-width: 1400px; margin: 0 auto; display: flex;
+  align-items: center; gap: 1.5rem; padding: 0.6rem 2rem; flex-wrap: wrap;
+}
+.steam-logo {
+  font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #66c0f4, #c7d5e0);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-decoration: none; white-space: nowrap;
+}
+.steam-nav {
+  display: flex; gap: 1.4rem; flex-wrap: wrap;
+  font-size: 0.85rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.4px;
+}
+.steam-nav a { color: #b8b6b4; text-decoration: none; transition: color 0.15s; }
+.steam-nav a:hover { color: #fff; }
+
+/* WRAPPER */
+.store-wrapper { max-width: 1100px; margin: 0 auto; padding: 2rem 2rem 3rem; }
+
+/* HERO */
+.download-hero {
+  position: relative; border-radius: 4px; overflow: hidden;
+  margin-bottom: 2rem;
+  background: linear-gradient(120deg, #2a475e 0%, #1b2838 60%, #16202d 100%);
+  border: 1px solid #2a3f5a;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 2rem;
+  padding: 2.5rem 3rem;
+}
+.download-hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(102,192,244,0.18), transparent 50%),
+    radial-gradient(circle at 10% 90%, rgba(117,176,34,0.10), transparent 40%);
+  pointer-events: none;
+}
+.hero-icon {
+  width: 160px; height: 160px; border-radius: 6px; object-fit: contain;
+  background: #0e141b; border: 2px solid #66c0f4; flex-shrink: 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6); position: relative; z-index: 2;
+  padding: 8px;
+}
+.hero-text { position: relative; z-index: 2; flex: 1; min-width: 260px; }
+.hero-title {
+  font-size: 2.2rem; font-weight: 800; color: #fff;
+  letter-spacing: -0.5px; margin-bottom: 0.4rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+.hero-title span { color: #66c0f4; }
+.hero-sub { font-size: 1rem; color: #c7d5e0; margin-bottom: 0.6rem; }
+.hero-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.hero-tag {
+  background: rgba(102,192,244,0.12); border: 1px solid rgba(102,192,244,0.35);
+  color: #66c0f4; padding: 0.2rem 0.7rem; border-radius: 3px;
+  font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;
+}
+
+/* OS SELECT */
+.section-title {
+  font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;
+  padding-bottom: 0.5rem; border-bottom: 1px solid #2a3f5a;
+  color: #fff; text-transform: uppercase; letter-spacing: 0.5px;
+  display: flex; align-items: center; gap: 0.6rem;
+}
+.section-title::before {
+  content: ''; width: 4px; height: 18px; background: #66c0f4; border-radius: 1px;
+}
+.os-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem; margin-bottom: 2rem;
+}
+.os-card {
+  background: #16202d; border: 1px solid #2a3f5a; border-radius: 4px;
+  padding: 1.4rem; display: flex; flex-direction: column; gap: 0.8rem;
+  transition: 0.15s; text-decoration: none; color: inherit;
+}
+.os-card:hover {
+  border-color: #66c0f4; background: #1b2a3a;
+  box-shadow: 0 0 16px rgba(102,192,244,0.25);
+  transform: translateY(-2px);
+}
+.os-card.disabled { opacity: 0.5; pointer-events: none; filter: grayscale(0.5); }
+.os-icon { font-size: 2rem; line-height: 1; }
+.os-name { font-size: 1.1rem; font-weight: 700; color: #fff; }
+.os-meta { font-size: 0.78rem; color: #8ba6b7; }
+.os-download {
+  margin-top: auto; background: linear-gradient(90deg, #75b022, #5c7e10);
+  border: none; color: #fff; text-decoration: none; font-weight: 700;
+  padding: 0.6rem 1rem; border-radius: 3px; text-align: center;
+  font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3); transition: 0.15s;
+}
+.os-card:hover .os-download {
+  background: linear-gradient(90deg, #8fcf3a, #6f9618);
+  box-shadow: 0 0 12px rgba(117,176,34,0.5);
+}
+
+/* INFO GRID */
+.info-grid {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.5rem; margin-bottom: 2rem;
+}
+.info-panel {
+  background: #16202d; border: 1px solid #2a3f5a; border-radius: 4px;
+  padding: 1.5rem;
+}
+.info-panel h3 {
+  font-size: 0.95rem; color: #fff; text-transform: uppercase;
+  letter-spacing: 0.5px; margin-bottom: 0.8rem; font-weight: 700;
+}
+.info-panel p { font-size: 0.88rem; color: #a4b3c2; line-height: 1.65; margin-bottom: 0.8rem; }
+.info-panel ul { list-style: none; padding: 0; }
+.info-panel ul li {
+  font-size: 0.85rem; color: #a4b3c2; padding: 0.3rem 0 0.3rem 1.2rem;
+  position: relative;
+}
+.info-panel ul li::before {
+  content: '▸'; position: absolute; left: 0; color: #66c0f4;
+}
+.specs-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+.specs-table th, .specs-table td {
+  text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid #22303f;
+}
+.specs-table th { color: #8ba6b7; font-weight: 400; width: 40%; }
+.specs-table td { color: #c7d5e0; }
+
+/* NOTICE */
+.notice {
+  background: rgba(102,192,244,0.08); border-left: 3px solid #66c0f4;
+  padding: 0.9rem 1.2rem; border-radius: 3px; margin-bottom: 2rem;
+  font-size: 0.82rem; color: #a4b3c2;
+}
+.notice strong { color: #66c0f4; }
+
+/* FOOTER */
+.footer-note {
+  margin-top: 2rem; text-align: center; font-size: 0.75rem;
+  border-top: 1px solid #2a3f5a; padding-top: 1.5rem; color: #5c6d7c;
+}
+
+@media (max-width: 780px) {
+  .store-wrapper { padding: 1.2rem; }
+  .download-hero { padding: 1.5rem; flex-direction: column; text-align: center; }
+  .hero-title { font-size: 1.6rem; }
+  .info-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="steam-topbar">
+  <div class="steam-topbar-inner">
+    <a href="/foxnewpunch/" class="steam-logo">FNP TECHNOLOGIES</a>
+    <nav class="steam-nav">
+      <a href="/foxnewpunch/">Магазин</a>
+      <a href="/foxnewpunch/#projectsGrid">Релизы</a>
+      <a href="/foxnewpunch/">Бездна</a>
+      <a href="/foxnewpunch/">Партнёры</a>
+    </nav>
+  </div>
+</div>
+
+<div class="store-wrapper">
+
+  <!-- HERO -->
+  <div class="download-hero">
+    <img class="hero-icon"
+         src="https://static.wikia.nocookie.net/foxnewpunch/images/a/ab/PunchXlib.png/revision/latest/scale-to-width-down/284?cb=20251208190136&path-prefix=ru"
+         alt="PUNCHX LIBRARY"
+         onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><rect width=\'100\' height=\'100\' fill=\'%231a1a2e\'/><text x=\'50\' y=\'58\' font-size=\'22\' text-anchor=\'middle\' fill=\'%2366c0f4\' font-weight=\'bold\'>PXL</text></svg>'">
+    <div class="hero-text">
+      <div class="hero-title">PUNCHX <span>LIBRARY</span></div>
+      <div class="hero-sub">Клиент-лаунчер и платформа распространения ПО экосистемы FNP.</div>
+      <div class="hero-tags">
+        <span class="hero-tag">Лаунчер</span>
+        <span class="hero-tag">PXL-формат</span>
+        <span class="hero-tag">Бесплатно</span>
+        <span class="hero-tag">Альфа</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- OS SELECT -->
+  <div class="section-title">Выберите вашу операционную систему</div>
+  <div class="os-grid">
+
+    <!-- WINDOWS -->
+    <a class="os-card" href="https://drive.google.com/file/d/1HNbq8u5Gx956VZzjsZaVe8cIvNZhFjLv/view?usp=drive_link" target="_blank" rel="noopener">
+      <div class="os-icon">🪟</div>
+      <div class="os-name">Windows</div>
+      <div class="os-meta">Windows 10 / 11 · 64-bit · ~110 MB</div>
+      <div class="os-download">Скачать для Windows</div>
+    </a>
+
+    <!-- LINUX (заглушка — замените ссылку, когда будет билд) -->
+    <div class="os-card disabled">
+      <div class="os-icon">🐧</div>
+      <div class="os-name">Linux</div>
+      <div class="os-meta">Скоро · сборка в разработке</div>
+      <div class="os-download">Недоступно</div>
+    </div>
+
+    <!-- ANDROID (заглушка) -->
+    <div class="os-card disabled">
+      <div class="os-icon">🤖</div>
+      <div class="os-name">Android</div>
+      <div class="os-meta">Скоро · мобильный клиент</div>
+      <div class="os-download">Недоступно</div>
+    </div>
+
+  </div>
+
+  <!-- INFO -->
+  <div class="info-grid">
+    <div class="info-panel">
+      <h3>Что такое PUNCHX LIBRARY</h3>
+      <p>PUNCHX LIBRARY — проприетарный клиент-лаунчер и платформа распространения программного обеспечения, разрабатываемый FNP TECHNOLOGIES. Создан для централизованного управления проектами, построенными на движке PUNCHX.</p>
+      <ul>
+        <li>Установка и обновление проектов FNP (ODYSSEY, VANILLA, FOXNEWPUNCH 2)</li>
+        <li>Единая точка запуска игр и инструментов</li>
+        <li>Интеграция с SILENT OPTIMIZER</li>
+        <li>Синхронизация сохранений и настроек</li>
+        <li>Поддержка PXL-контейнеров</li>
+      </ul>
+    </div>
+    <div class="info-panel">
+      <h3>Системные требования</h3>
+      <table class="specs-table">
+        <tr><th>ОС</th><td>Windows 10/11 (64-bit)</td></tr>
+        <tr><th>Процессор</th><td>2 ядра, 2.0 GHz+</td></tr>
+        <tr><th>Память</th><td>4 GB RAM</td></tr>
+        <tr><th>Диск</th><td>200 MB свободно</td></tr>
+        <tr><th>Сеть</th><td>Требуется интернет</td></tr>
+        <tr><th>Версия</th><td>Alpha (закрытая)</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="notice">
+    <strong>Обратите внимание:</strong> PUNCHX LIBRARY находится на стадии закрытого альфа-тестирования. Доступ предоставляется сотрудникам FNP Technologies, обладателям FNPpass уровня VIOLET и приглашённым тестировщикам. Дата публичного релиза не объявлена.
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer-note">
+    FNP TECHNOLOGIES — ЦИФРОВАЯ АРХЕОЛОГИЯ<br>
+    PUNCHX LIBRARY · PXL-формат · 2026
+  </div>
+
+</div>
+</body>
+</html>
